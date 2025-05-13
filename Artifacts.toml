@@ -1,0 +1,104 @@
+[[NodeJS_22]]
+arch = "aarch64"
+git-tree-sha1 = "1e6497a120171431baad1d5321d4a87d2e90e82f"
+os = "macos"
+
+    [[NodeJS_22.download]]
+    sha256 = "d88889b1e17bec9a16315e1512861447d12ba9e7f45e96e609874e7becd3b96d"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.aarch64-apple-darwin.tar.gz"
+[[NodeJS_22]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac8f168628110c80ec0f6b54b2797ac038b71575"
+libc = "glibc"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "e04604649bdfbe0c1003f4a21712e08e12ff16e1d96b7d14cd31dca314e7fc0b"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.aarch64-linux-gnu-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "aarch64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "ac8f168628110c80ec0f6b54b2797ac038b71575"
+libc = "musl"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "e04604649bdfbe0c1003f4a21712e08e12ff16e1d96b7d14cd31dca314e7fc0b"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.aarch64-linux-musl-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "766614a9b190d747e114145c8795401a3a35b0c4"
+libc = "glibc"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "df319d44bbf956fea4f7869d28a26e67532ad4f498aad534cb6b1ff55fd7fd5e"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "armv7l"
+call_abi = "eabihf"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "766614a9b190d747e114145c8795401a3a35b0c4"
+libc = "musl"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "df319d44bbf956fea4f7869d28a26e67532ad4f498aad534cb6b1ff55fd7fd5e"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "i686"
+git-tree-sha1 = "1bc861ec974ec6cb195bfbd574dfdbdbb5b7ef71"
+os = "windows"
+
+    [[NodeJS_22.download]]
+    sha256 = "255e59c1270fd7ac19047a9ec1f626419ab18935dec9ee66f1eba92015041064"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.i686-w64-mingw32.tar.gz"
+[[NodeJS_22]]
+arch = "powerpc64le"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "383fd79f9ff8040d3c139a46faea3229de73860d"
+libc = "glibc"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "5d6bad1d1ebb1f8adecef88cdb0abe8cd0b60ae4585ce13d25e69be0eeb097f0"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "x86_64"
+git-tree-sha1 = "4d96193ed39db2b7ef67886d593447e8cf4f80b6"
+os = "macos"
+
+    [[NodeJS_22.download]]
+    sha256 = "18fbd6e2623cf3d37b146fb37ae10851b6814f57dab08b49cfdb4e2262982d7f"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.x86_64-apple-darwin.tar.gz"
+[[NodeJS_22]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "305cc8733becb58b8ca358517ba9029f43e5fb43"
+libc = "glibc"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "80803317e7d2670dae8daa841a04755641cd2a950e6c29178916fdd2b0fa08da"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.x86_64-linux-gnu-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "x86_64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "305cc8733becb58b8ca358517ba9029f43e5fb43"
+libc = "musl"
+os = "linux"
+
+    [[NodeJS_22.download]]
+    sha256 = "80803317e7d2670dae8daa841a04755641cd2a950e6c29178916fdd2b0fa08da"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.x86_64-linux-musl-cxx11.tar.gz"
+[[NodeJS_22]]
+arch = "x86_64"
+git-tree-sha1 = "65605439f46f528c05d92567c9ba4622af60b526"
+os = "windows"
+
+    [[NodeJS_22.download]]
+    sha256 = "2ddd4b30eb4875ae19a3d9fb410edd200c99c7696dfbf93032ad0097d7df912f"
+    url = "https://github.com/JuliaBinaryWrappers/NodeJS_22_jll.jl/releases/download/NodeJS_22-v22.15.0+0/NodeJS_22.v22.15.0.x86_64-w64-mingw32.tar.gz"
